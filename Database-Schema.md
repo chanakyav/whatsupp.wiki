@@ -51,6 +51,7 @@
 | updated_at     |   datetime  | not null |
 
 * `chat_id` references chats
+* index on `chat_id`
 
 ## room_messages
 
@@ -63,3 +64,4 @@
 | updated_at     |   datetime  | not null |
 
 * `room_id` references rooms
+* index on `room_id`
