@@ -16,7 +16,7 @@
 ### `contacts`
 * `GET /api/contacts` - returns relevant contacts (filtered by data/params)
 * `POST /api/contacts` - creates a contact 
-* `DELETE /api/contacts/` - removes a contact (deletes by pair: user_id & contact_id)
+* `DELETE /api/contacts` - removes a contact (deletes by pair: user_id & contact_id)
 
 ### `chats`
 * `GET /api/chats/` - returns relevant chats
