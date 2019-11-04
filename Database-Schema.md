@@ -38,7 +38,7 @@
 | created_at     |   datetime  | not null |
 | updated_at     |   datetime  | not null |
 
-## room_messages
+## messages
 
 |  column name   |  data type  | details |
 | -------------- | ----------- | ------- |
