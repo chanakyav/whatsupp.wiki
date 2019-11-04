@@ -12,7 +12,7 @@
 | created_at     |   datetime  | not null |
 | updated_at     |   datetime  | not null |
 
-* index on `username, unique: true`
+* index on `phone_number, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -37,9 +37,6 @@
 | name           |   string    | not null |
 | created_at     |   datetime  | not null |
 | updated_at     |   datetime  | not null |
-
-* `chat_id` references chats
-* index on `chat_id`
 
 ## room_messages
 
