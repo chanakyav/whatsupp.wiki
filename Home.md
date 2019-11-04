@@ -2,6 +2,8 @@ Welcome to the whatsupp wiki!
 
 # WhatsUpp Proposal
 
+[WhatsUpp Heroku]()
+
 + [MVP List](mvp-List)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
