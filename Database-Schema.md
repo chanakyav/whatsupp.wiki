@@ -30,23 +30,11 @@
 * `contact_id` references users
 * index on `[:user_id, :contact_id], unique: true`
 
-## chats
-|  column name   |  data type  | details |
-| -------------- | ----------- | ------- |
-| id             |   integer   | not null, primary key |
-| sender_id      |   integer   | not null, indexed, foreign key |
-| receiver_id    |   integer   | not null, indexed, foreign key |
-| created_at     |   datetime  | not null |
-| updated_at     |   datetime  | not null |
-
-* `sender_id` references users
-* `receiver_id` references users
-
 ## rooms
 |  column name   |  data type  | details |
 | -------------- | ----------- | ------- |
 | id             |   integer   | not null, primary key |
-| chat_id        |   integer   | not null, indexed, foreign key |
+| name           |   string    | not null |
 | created_at     |   datetime  | not null |
 | updated_at     |   datetime  | not null |
 
@@ -65,3 +53,15 @@
 
 * `room_id` references rooms
 * index on `room_id`
+
+## chats
+|  column name   |  data type  | details |
+| -------------- | ----------- | ------- |
+| id             |   integer   | not null, primary key |
+| room_id        |   integer   | not null, indexed, foreign key |
+| user_id        |   integer   | not null, indexed, foreign key |
+| created_at     |   datetime  | not null |
+| updated_at     |   datetime  | not null |
+
+* `room_id` references rooms
+* `user_id` references users
