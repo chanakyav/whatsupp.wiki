@@ -30,7 +30,7 @@
 * `contact_id` references users
 * index on `[:user_id, :contact_id], unique: true`
 
-## rooms
+## `rooms`
 |  column name   |  data type  | details |
 | -------------- | ----------- | ------- |
 | `id`             |   integer   | not null, primary key |
