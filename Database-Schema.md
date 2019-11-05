@@ -16,7 +16,7 @@
 * index on `phone_number, unique: true`
 * index on `session_token, unique: true`
 
-## contacts
+## `contacts`
 
 |  column name   |  data type  | details |
 | -------------- | ----------- | ------- |
@@ -38,7 +38,7 @@
 | `created_at`     |   datetime  | not null |
 | `updated_at`     |   datetime  | not null |
 
-## messages
+## `messages`
 
 |  column name   |  data type  | details |
 | -------------- | ----------- | ------- |
@@ -51,7 +51,7 @@
 * `room_id` references rooms
 * index on `room_id`
 
-## chats
+## `chats`
 |  column name   |  data type  | details |
 | -------------- | ----------- | ------- |
 | `id`             |   integer   | not null, primary key |
