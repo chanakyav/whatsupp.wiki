@@ -16,6 +16,17 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
+* `/dashboard`
+  * `Dashboard`
+    * `Profile`
+      * `Contacts`
+    * `ChatList`
+      * `ChatIndexItem`
+    * `Chatbox`
+      * `ChatNavBar`
+      * `ChatMessages`
+      * `ChatMessageBox`
+
 
 
 
