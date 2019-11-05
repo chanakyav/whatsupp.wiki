@@ -14,7 +14,7 @@
 * `DELETE /api/session` - log out
 
 ### `contacts`
-* `GET /api/contacts` - returns relevant contacts (filtered by data/params)
+* `GET /api/contacts/:user_id` - returns contacts of user 
 * `POST /api/contacts` - creates a contact 
 * `DELETE /api/contacts` - removes a contact (deletes by pair: user_id & contact_id)
 
