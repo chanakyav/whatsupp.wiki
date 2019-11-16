@@ -2,7 +2,7 @@ Welcome to the whatsupp wiki!
 
 # WhatsUpp Proposal
 
-[WhatsUpp Heroku]()
+[WhatsUpp Heroku](https://whatsupp-chat.herokuapp.com/)
 
 + [MVP List](mvp-List)
 + [Database Schema](database-schema)
